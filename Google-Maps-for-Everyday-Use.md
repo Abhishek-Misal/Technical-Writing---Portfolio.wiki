@@ -13,12 +13,6 @@ This document explains the basic functionalities in Google Maps, including how i
 # What is Google Maps and how does it work?
 Google Maps is a mapping service that gives satellite and aerial imagery, Street View pictures, and reviews for accurate navigation and exploration. It started as a desktop program in the year 2004 and has now evolved into a web and mobile app after Google bought Where 2 Technologies. Location accuracy comes from GPS, Wi-Fi, and cell signals, while real-time traffic depends on crowdsourced phone data, road sensors, and reports analysed by Artificial Intelligence.
 
-<div align="left"> 
-	<a href="https://www.youtube.com/watch?v=UzbTRC-QoTA"> 
-		<img src="https://img.youtube.com/vi/UzbTRC-QoTA/0.jpg" style="width:100%;"> 
-	</a> 
-</div>
-
 ### Example
 Planning a trip from Pune to Bengaluru: Enter addresses, and Maps calculates distance (about 844 km), ETA (16 hours), and alternatives avoiding tolls. It factors in live traffic, suggesting detours if needed, and shows gas stations along the way.
 
@@ -51,7 +45,7 @@ Be signed into a Google account; have location access enabled; know the place's 
 1. Open Google Maps.  
 2. Search for the place or drop a pin where it's missing.  
 3. Tap "Suggest an edit" (or "Add a missing place" for new ones).
- 
+ ![alt](Suggest an edit.jpeg)
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
 
@@ -114,6 +108,12 @@ App provides optimized ETA and directions, rerouting if traffic changes, with ea
 
 ### Example  
 Errands: Start home, add grocery, bank, pharmacy; reorder for shortest path—app navigates sequentially, saving time. 
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=UzbTRC-QoTA"> 
+		<img src="https://img.youtube.com/vi/UzbTRC-QoTA/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 
 
