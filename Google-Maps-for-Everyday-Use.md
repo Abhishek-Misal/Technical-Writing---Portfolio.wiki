@@ -45,7 +45,6 @@ Be signed into a Google account; have location access enabled; know the place's 
 1. Open Google Maps.  
 2. Search for the place or drop a pin where it's missing.  
 3. Tap "Suggest an edit" (or "Add a missing place" for new ones).
- ![Suggest an edit](Suggest an edit.jpeg)
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
 
