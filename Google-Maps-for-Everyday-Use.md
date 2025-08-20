@@ -50,7 +50,8 @@ Be signed into a Google account; have location access enabled; know the place's 
 ## Steps to add or edit places in Google Maps
 1. Open Google Maps.  
 2. Search for the place or drop a pin where it's missing.  
-3. Tap "Suggest an edit" (or "Add a missing place" for new ones).  
+3. Tap "Suggest an edit" (or "Add a missing place" for new ones).
+ 
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
 
