@@ -2,6 +2,7 @@
 This document explains the basic functionalities in Google Maps, including how it gathers and processes data to give navigation, updates and user contributions. You’ll learn its mechanics, data sources and integration of features such as Street View and traffic detection.
 
 # Table of Contents
+
 1. [What is Google Maps and how does it work?](#What-is-Google-Maps-and-how-does-it-work?)
 2. [Contribute photos and reviews in Google Maps](#Contribute-photos-and-reviews-in-Google-Maps)
 3. [Add or edit places in Google Maps](#Add-or-edit-places-in-Google-Maps)
@@ -10,13 +11,7 @@ This document explains the basic functionalities in Google Maps, including how i
 6. [Set up multi-stop routes](#Set-up-multi-stop-routes)
 7. [Reference](#Reference)
 
-What is Google Maps and how does it work?
-Contribute photos and reviews in Google Maps
-Add or edit places in Google Maps
-Share a specific pinned location, not an address
-Navigate indoors in Google Maps
-Set up multi-stop routes
-Reference
+***
 
 # What is Google Maps and how does it work?
 
