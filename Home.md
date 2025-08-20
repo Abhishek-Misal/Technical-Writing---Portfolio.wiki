@@ -23,8 +23,8 @@ Reference
 Google Maps is a mapping service that gives satellite and aerial imagery, Street View pictures, and reviews for accurate navigation and exploration. It started as a desktop program in the year 2004 and has now evolved into a web and mobile app after Google bought Where 2 Technologies. Location accuracy comes from GPS, Wi-Fi, and cell signals, while real-time traffic depends on crowdsourced phone data, road sensors, and reports analysed by Artificial Intelligence.
 
 <div align="left"> 
-	<a href="https://www.youtube.com/watch?v=RQJ3HmVtN4w"> 
-		<img src="https://img.youtube.com/vi/RQJ3HmVtN4w/0.jpg" style="width:100%;"> 
+	<a href="https://www.youtube.com/watch?v=UzbTRC-QoTA"> 
+		<img src="https://img.youtube.com/vi/UzbTRC-QoTA/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
