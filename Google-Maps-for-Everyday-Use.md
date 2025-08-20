@@ -2,7 +2,6 @@
 This document explains the basic functionalities in Google Maps, including how it gathers and processes data to give navigation, updates and user contributions. You’ll learn its mechanics, data sources and integration of features such as Street View and traffic detection.
 
 # Table of Contents
-
 1. [What is Google Maps and how does it work?](#What-is-Google-Maps-and-how-does-it-work?)
 2. [Contribute photos and reviews in Google Maps](#Contribute-photos-and-reviews-in-Google-Maps)
 3. [Add or edit places in Google Maps](#Add-or-edit-places-in-Google-Maps)
@@ -11,10 +10,7 @@ This document explains the basic functionalities in Google Maps, including how i
 6. [Set up multi-stop routes](#Set-up-multi-stop-routes)
 7. [Reference](#Reference)
 
-***
-
 # What is Google Maps and how does it work?
-
 Google Maps is a mapping service that gives satellite and aerial imagery, Street View pictures, and reviews for accurate navigation and exploration. It started as a desktop program in the year 2004 and has now evolved into a web and mobile app after Google bought Where 2 Technologies. Location accuracy comes from GPS, Wi-Fi, and cell signals, while real-time traffic depends on crowdsourced phone data, road sensors, and reports analysed by Artificial Intelligence.
 
 <div align="left"> 
@@ -26,91 +22,96 @@ Google Maps is a mapping service that gives satellite and aerial imagery, Street
 ### Example
 Planning a trip from Pune to Bengaluru: Enter addresses, and Maps calculates distance (about 844 km), ETA (16 hours), and alternatives avoiding tolls. It factors in live traffic, suggesting detours if needed, and shows gas stations along the way.
 
-***
-
 # Contribute photos and reviews in Google Maps
 
-This task guides you through adding reviews and photos to places on Google Maps, helping others make informed decisions while earning points as a Local Guide. 
-
 ## Prerequisites  
-Have a Google account signed in on the Maps app; enable location services for accurate contributions; follow content policies to avoid removal (no spam or inappropriate material). 
-Steps to contribute photos and reviews in Google Maps
+Have a Google account signed in on the Maps app; enable location services for accurate contributions; follow content policies to avoid removal (no spam or inappropriate material).
+
+## Steps to contribute photos and reviews in Google Maps
 1. Open Google Maps app.  
 2. Search for or tap a place on the map.  
-3. Scroll to "Reviews" and tap "Write a review."  
-4. Rate with stars, add text (up to 4,000 characters), and tap the camera icon to add photos or videos (up to 10, under 10MB each).  
-5. Select categories like "Food" or "Interior" for photos.  
-6. Tap "Post" to submit.
+3. Scroll to "Review summary" and tap "Add review."  
+4. Rate with stars.
+5. Add text (up to 4,000 characters), and tap the camera icon to add photos & videos (under 10MB each).
+6. Select categories.  
+7. Tap "Post" to submit.
 
-Result  
+## Result  
 Your review and photos appear publicly on the place's profile after moderation, visible to others with your name and profile info. 
-Example  
+
+### Example  
 Visiting a cafe: Search it, rate 4 stars, write "Cosy spot with great lattes," add a photo of the interior, and post. It shows up in reviews, helping future visitors. 
 
 # Add or edit places in Google Maps
-Summary  
-This method explains suggesting additions or edits to places on Google Maps, like adding missing spots or correcting details, to improve map accuracy. 
-Prerequisites  
+
+## Prerequisites  
 Be signed into a Google account; have location access enabled; know the place's accurate details (address, hours, etc.) for valid suggestions.
-Steps to add or edit places in Google Maps
+
+## Steps to add or edit places in Google Maps
 1. Open Google Maps.  
 2. Search for the place or drop a pin where it's missing.  
 3. Tap "Suggest an edit" (or "Add a missing place" for new ones).  
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
-Result  
+
+## Result  
 Google reviews your suggestion; if approved, the place updates on the map for all users, potentially earning your Local Guide points.
-Example  
+
+### Example  
 Spotting a new park: Drop a pin, suggest "Add a missing place," enter name/address/category as "Park," add hours, submit. It appears after approval.  
 
 # Share a specific pinned location
-Summary  
-This task covers dropping a pin on an exact spot (like a trailhead) and sharing it via link or app, without relying on formal addresses.
-Prerequisites  
+
+## Prerequisites  
 Enable location services; have the Maps app installed; ensure recipients have Maps or a browser to open the shared link.
-Steps to share a specific pinned location
+
+## Steps to share a specific pinned location
 1. Open Google Maps.
 2. Tap and hold on the map to drop a pin at the spot.
 3. Tap the pin to see details (coordinates appear).
 4. Tap "Share" and choose an app (e.g., Messages) or copy the link.
 5. Send to contacts.
-Result
+
+## Result
 Recipients get a link opening the exact pinned spot in Maps, with options for directions or saving.
-Example  
+
+### Example  
 Meeting at a beach spot: Drop a pin on the sand, share via text. Friend opens link, gets directions straight to the pin.
 
 # Navigate indoors in Google Maps
-Summary  
-This procedure details using indoor maps for floor-by-floor navigation in large venues, helping find gates, stores, or exits efficiently.
-Prerequisites  
+
+## Prerequisites  
 Have the latest Maps app; enable location services (uses Wi-Fi/beacons for indoor accuracy); venue must have submitted floor plans to Google.
 
-Steps to navigate Indoors in Google Maps
+## Steps to navigate Indoors in Google Maps
 1. Open Google Maps and search the venue (e.g., "Pune Airport").
 2. Zoom in until floor plans appear.
 3. Tap the level switcher (bottom right) to select floors.
 4. Enter a specific spot (e.g., "Gate A5") and tap "Directions."
 5. Choose walking mode and tap "Start."
-Result
+
+## Result
 Turn-by-turn guidance shows on the indoor map, with arrows for elevators/stairs, leading you to the destination.
-Example
+
+### Example
 At a mall: Search store on level 2, select floor, get directions from entrance—app guides via escalators to the shop.
 
 # Set up multi-stop routes
-Summary  
-This task outlines creating routes with up to 10 stops, ideal for errands or trips, with options to reorder for efficiency.
-Prerequisites  
+
+## Prerequisites  
 Sign into Google account; enable traffic layer for real-time updates; limit to 10 stops (including start/end).
-Steps to set up multi-stop routes
+
+## Steps to set up multi-stop routes
 1. Open Google Maps and tap "Directions."  
 2. Enter start and first destination.  
 3. Tap three dots > "Add stop," enter next address.  
 4. Repeat for up to 9 stops; drag to reorder.  
 5. Tap "Done" and "Start" for navigation.
-Result  
+
+## Result  
 App provides optimized ETA and directions, rerouting if traffic changes, with each stop removed upon arrival.  
 
-Example  
+### Example  
 Errands: Start home, add grocery, bank, pharmacy; reorder for shortest path—app navigates sequentially, saving time. 
 
 
