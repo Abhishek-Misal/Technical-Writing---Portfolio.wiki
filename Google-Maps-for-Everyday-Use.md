@@ -46,10 +46,12 @@ Be signed into a Google account; have location access enabled; know the place's 
 2. Search for the place or drop a pin where it's missing.  
 3. Tap "Suggest an edit" (or "Add a missing place" for new ones).
 
-![alt](Suggest an edit.jpeg)
+![alt](https://github.com/Abhishek-Misal/Technical-Writing---Portfolio/blob/b8e8acc709696b280f07e4fa3b61fd71131632a4/Suggest%20an%20edit.jpeg)
 
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
+
+
 
 ## Result  
 Google reviews your suggestion; if approved, the place updates on the map for all users, potentially earning your Local Guide points.
