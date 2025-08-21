@@ -69,6 +69,9 @@ Enable location services; have the Maps app installed; ensure recipients have Ma
 2. Tap and hold on the map to drop a pin at the spot.
 3. Tap the pin to see details (coordinates appear).
 4. Tap "Share" and choose an app (e.g., Messages) or copy the link.
+
+![alt](https://github.com/Abhishek-Misal/Technical-Writing---Portfolio/blob/e24bb51f312b281b0471e5c862734de104eb92c7/Share.jpeg)
+
 5. Send to contacts.
 
 ## Result
