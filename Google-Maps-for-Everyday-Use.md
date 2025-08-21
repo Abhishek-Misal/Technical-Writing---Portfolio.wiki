@@ -86,10 +86,10 @@ Meeting at a beach spot: Drop a pin on the sand, share via text. Friend opens li
 Have the latest Maps app; enable location services (uses Wi-Fi/beacons for indoor accuracy); venue must have submitted floor plans to Google.
 
 ## Steps to navigate Indoors in Google Maps
-1. Open Google Maps and search the venue (e.g., "Pune Airport").
+1. Open Google Maps and search the venue (e.g., "Phoenix Marketcity Pune").
 2. Zoom in until floor plans appear.
-3. Tap the level switcher (bottom right) to select floors.
-4. Enter a specific spot (e.g., "Gate A5") and tap "Directions."
+3. Tap the level switcher to select floors.
+4. Enter a specific spot (e.g., "Taco bell") and tap "Directions."
 5. Choose walking mode and tap "Start."
 
 ## Result
