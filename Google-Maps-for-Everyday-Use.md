@@ -51,7 +51,7 @@ Be signed into a Google account; have location access enabled; know the place's 
 4. Enter or update details like name, address, category, hours, phone, or website.  
 5. Add photos if needed, then tap "Submit."
 
-
+![alt](https://github.com/Abhishek-Misal/Technical-Writing---Portfolio/blob/b8e8acc709696b280f07e4fa3b61fd71131632a4/Submit.jpeg)
 
 ## Result  
 Google reviews your suggestion; if approved, the place updates on the map for all users, potentially earning your Local Guide points.
